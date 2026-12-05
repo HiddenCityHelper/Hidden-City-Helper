@@ -21,6 +21,8 @@ PCのAndroidエミュレーターでアイテム探しゲーム『Hidden City（
    - BlueStacks 5 / LDPlayer / NoxPlayer / MEmu / MuMu Player 12 のプリセットを搭載しています。<br>
     ※実機での動作確認は BlueStacks 5 のみ実施済み
 
+* **画面イメージ・動作デモ（GIF）:** [こちらのページから確認できます](./DEMO.md)
+
 ## 動作環境・対応エミュレーター
 - **OS:** Windows 10 / 11 (64bit)
 - **動作確認済み:** BlueStacks 5
