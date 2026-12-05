@@ -36,7 +36,7 @@ PCのAndroidエミュレーターでアイテム探しゲーム『Hidden City（
 
 * **VirusTotal スキャン結果URL:**
   https://virustotal.com
-  （※リンクからトップページに飛ぶ場合は、上記URLの `15baa514...` の文字列をVirusTotalの検索窓に貼り付けると結果が表示されます）
+  （※リンクからトップページに飛ぶ場合は、上記URLの `15baa51440f15f46b1c3158b9412cf885b3d82fd59c13c7c427ecdd5fe51e00c` の文字列をVirusTotalの検索窓に貼り付けると結果が表示されます）
 
 <img width="1650" height="927" alt="virus_check" src="https://github.com/user-attachments/assets/386442c0-73e2-4b3f-b708-8c19eb1e5dec" />
 
