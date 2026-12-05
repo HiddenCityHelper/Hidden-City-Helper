@@ -17,12 +17,14 @@ PCのAndroidエミュレーターでアイテム探しゲーム『Hidden City（
 4. **一時停止連動＆オーバーレイ操作（ADB連携）**
    - エミュレーターのADB機能を利用し、アイテム欄の更新と同時にゲームを一時停止したり、ゲーム画面上の一時停止ボタン位置から直接操作したりできます。
 
-5. **マルチエミュレーター対応**
-   - BlueStacks 5 / LDPlayer / NoxPlayer / MEmu / MuMu Player 12 に対応しています。
+5. **マルチエミュレーター対応（プリセット搭載）**
+   - BlueStacks 5 / LDPlayer / NoxPlayer / MEmu / MuMu Player 12 のプリセットを搭載しています（※実機での動作確認は BlueStacks 5 のみ実施済み）。
 
 ## 動作環境・対応エミュレーター
 - **OS:** Windows 10 / 11 (64bit)
-- **対応エミュレーター:** BlueStacks 5, LDPlayer, NoxPlayer, MEmu, MuMu Player 12（各エミュレーター側の「ADBデバッグ」を有効にしてご使用ください）
+- **動作確認済み:** BlueStacks 5
+- **プリセット対応（未検証）:** LDPlayer / NoxPlayer / MEmu / MuMu Player 12
+  ※いずれのエミュレーターも、設定から「ADBデバッグ」を有効にしてご使用ください。他エミュレーターでの動作報告も歓迎です！
 
 ## ダウンロード・使い方
 1. 本ページ右側の **[Releases]** から最新の `.exe` ファイル（または `.zip`）をダウンロードします。
