@@ -34,9 +34,11 @@ PCのAndroidエミュレーターでアイテム探しゲーム『Hidden City（
 配布している実行ファイル（`HiddenCityHelper_v1.2.2.exe`）は **VirusTotal** にてスキャン済みです（61社中59社が安全判定）。
 ※一部エンジン（2社）で検出されている警告は、Python（PyInstaller）でEXE化した個人開発ツール特有の誤検知です。中身を確認できるようPythonソースコードも本リポジトリ内にすべて公開しています。
 
-* **VirusTotal スキャン結果:** [スキャン結果ページはこちら](https://virustotal.com)
+* **VirusTotal スキャン結果URL:**
+  https://virustotal.com
+  （※リンクからトップページに飛ぶ場合は、上記URLの `15baa514...` の文字列をVirusTotalの検索窓に貼り付けると結果が表示されます）
 
-<img width="1650" height="927" alt="virus_check" src="https://github.com" />
+<img width="1650" height="927" alt="virus_check" src="https://github.com/user-attachments/assets/386442c0-73e2-4b3f-b708-8c19eb1e5dec" />
 
 ※Python（PyInstaller）でEXE化しているため、環境によってはWindows Defender等で警告が出る場合がありますが、不正なプログラムは含まれておりません。
 
