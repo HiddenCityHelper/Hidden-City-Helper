@@ -24,12 +24,13 @@
 * **対象環境:** PC版（Steam / Microsoft Store）、BlueStacks 5、LDPlayer、NoxPlayer、MEmu、MuMu Player 12（その他任意のウィンドウ指定も可能）
 
 ## ダウンロード・使い方
-1. 本ページ右側の **[Releases]** から最新の `HiddenCityHelper_v2.0.exe` をダウンロードします。  
+1. 本ページ右側の **[Releases]** から最新の `HiddenCityHelper_v2.0.zip` をダウンロードします。
+2. ダウンロードしたzipファイルを解凍すると `HiddenCityHelper_v2.0.exe` が生成されます。
    ※設定ファイル（`viewer_helper_config.json`）が自動作成されるため、専用のフォルダを作ってその中に入れてから実行するのがおすすめです。
 
-2. ダウンロードした `HiddenCityHelper_v2.0.exe` をダブルクリックして起動します。
+3. ダウンロードした `HiddenCityHelper_v2.0.exe` をダブルクリックして起動します。
 
-3. アプリ右上の **[⚙ 設定] ＞ [キャプチャ対象設定]** から使用中のプラットフォーム（またはウィンドウタイトル）を選択し、各モードのキャプチャボタンを押してご利用ください。
+4. アプリ右上の **[⚙ 設定] ＞ [キャプチャ対象設定]** から使用中のプラットフォーム（またはウィンドウタイトル）を選択し、各モードのキャプチャボタンを押してご利用ください。
 
 ## 安全性について
 * 本ツールはWindowsの標準APIで画面の見た目をキャプチャし、別ウィンドウ上で画像加工を行うだけのツールです。
@@ -37,7 +38,11 @@
 * 中身を確認できるようPythonソースコード（`HiddenCityHelper_v2.0.py`）も本リポジトリ内にすべて公開しています。
 
 ※Python（PyInstaller）でEXE化しているため、環境によってはWindows Defenderや一部のセキュリティソフトで警告が出る場合がありますが、不正なプログラムは含まれておりません。  
-（※必要に応じて、新しい `HiddenCityHelper_v2.0.exe` の VirusTotal スキャン結果URLや画像をここに掲載してください）
+**VirusTotal スキャン結果:**
+[スキャン結果ページはこちら]
+https://www.virustotal.com/gui/file/5a2ae0e9d8ef703c72f3dfd38d41023eb7d20f2bd33639b047e91dc0d4267980?nocache=1
+<img width="1599" height="1087" alt="virus_check" src="https://github.com/user-attachments/assets/d5806700-0259-4a23-bd26-20a4cbd08564" />
+
 
 ## 免責事項
 * 本ツールは個人利用を目的とした画面表示・比較の補助ツールです。
