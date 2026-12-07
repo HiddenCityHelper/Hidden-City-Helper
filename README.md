@@ -38,9 +38,12 @@
 * 中身を確認できるようPythonソースコード（`HiddenCityHelper_v2.0.py`）も本リポジトリ内にすべて公開しています。
 
 ※Python（PyInstaller）でEXE化しているため、環境によってはWindows Defenderや一部のセキュリティソフトで警告が出る場合がありますが、不正なプログラムは含まれておりません。  
-**VirusTotal スキャン結果:**<BR>
-[スキャン結果ページはこちら↓↓]
-https://www.virustotal.com/gui/file/5a2ae0e9d8ef703c72f3dfd38d41023eb7d20f2bd33639b047e91dc0d4267980?nocache=1
+<br>
+<br>
+**VirusTotal スキャン結果:**  
+[▶ スキャン結果ページはこちら（VirusTotal）](https://virustotal.com)<br>
+ハッシュ値：5a2ae0e9d8ef703c72f3dfd38d41023eb7d20f2bd33639b047e91dc0d4267980
+<br>
 <br><br><img width="1599" height="1087" alt="virus_check" src="https://github.com/user-attachments/assets/d5806700-0259-4a23-bd26-20a4cbd08564" />
 
 
