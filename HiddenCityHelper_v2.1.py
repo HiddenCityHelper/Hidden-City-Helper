@@ -883,7 +883,7 @@ class ScreenCompareHelperApp:
             ("表示リセット[F1]", "#ecf0f1", "black", s_font_norm, self.reset_view, "reset"),
         ]
         if is_upside:
-            flip_txt = "正立表示" if self.upside_is_game_oriented else "反転表示"
+            flip_txt = "通常表示" if self.upside_is_game_oriented else "反転表示"
             flip_bg = "#2c3e50" if self.upside_is_game_oriented else "#8e44ad"
             row1_items.append(
                 (flip_txt, flip_bg, "white", s_font_bold, self.toggle_flip_scene_and_markers, "flip")
@@ -1138,7 +1138,7 @@ class ScreenCompareHelperApp:
     def _sync_flip_button_ui(self):
         if hasattr(self, "flip_toggle_btn") and self.flip_toggle_btn.winfo_exists():
             self.flip_toggle_btn.config(
-                text="正立表示" if self.upside_is_game_oriented else "反転表示",
+                text="通常表示" if self.upside_is_game_oriented else "反転表示",
                 bg="#2c3e50" if self.upside_is_game_oriented else "#8e44ad",
             )
 
@@ -1243,7 +1243,7 @@ class ScreenCompareHelperApp:
         self._update_item_bar_display(bar_img)
         self._compose_vertical_image()
         msg = (
-            "下画面をキャプチャし、正立の一枚絵に結合しました（「反転表示」ボタンで逆さま表示に切替可）"
+            "下画面をキャプチャし、通常の一枚絵に結合しました（「反転表示」ボタンで逆さま表示に切替可）"
             if is_upside
             else "下画面をキャプチャし、下部アイテム欄を更新しました"
         )
@@ -1263,7 +1263,7 @@ class ScreenCompareHelperApp:
         if self.upside_is_game_oriented:
             self.status_label.config(text="🔄 画面と丸印を上下反転しました（元の逆さま向き）")
         else:
-            self.status_label.config(text="🔄 画面と丸印を正立表示に戻しました")
+            self.status_label.config(text="🔄 画面と丸印を通常表示に戻しました")
 
     def update_item_bar_only(self):
         img = self._grab_emulator()
