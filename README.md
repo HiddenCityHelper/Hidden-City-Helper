@@ -46,11 +46,11 @@
 [▶ スキャン結果ページはこちら（VirusTotal）](https://virustotal.com)<br>
 `V2.0` ハッシュ値：5a2ae0e9d8ef703c72f3dfd38d41023eb7d20f2bd33639b047e91dc0d4267980
 <br>
-`V2.1` ハッシュ値：d23d123d89ddd87ae38c2039bfb8b247c803f53a2979a052a975a6f8c6415dca
+`V2.1` ハッシュ値：c0ea5e05ff24edfbe896060a9d924a38b6177e81e906cc70554d8d6b4ce744a7
 <br>
 <br>
 画像はV2.1のスキャン結果です
-<br><img width="1560" height="942" alt="virus_check" src="https://github.com/user-attachments/assets/4b00c4e5-f18d-4aed-aa3d-89944bb92d45" />
+<br><img width="1676" height="943" alt="virus_check" src="https://github.com/user-attachments/assets/0117ab72-6ff6-422a-a423-c9bf89c37886" />
 
 ## 免責事項
 * 本ツールは個人利用を目的とした画面表示・比較の補助ツールです。
