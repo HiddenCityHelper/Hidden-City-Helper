@@ -19,6 +19,8 @@
 4. **マルチプラットフォーム対応（PC版・エミュレーター両対応）**
    * **PC版（Steam / Microsoft Store）** および各種Androidエミュレーター（**BlueStacks 5 / LDPlayer / NoxPlayer / MEmu / MuMu Player 12**）の画面キャプチャに対応しています。
 
+📖 **各モードの詳しい操作手順は [操作マニュアル（manual.md）](manual.md) をご覧ください。**
+
 ## 動作環境
 * **OS:** Windows 10 / 11 (64bit)
 * **対象環境:** PC版（Steam / Microsoft Store）、BlueStacks 5、LDPlayer、NoxPlayer、MEmu、MuMu Player 12（その他任意のウィンドウ指定も可能）
